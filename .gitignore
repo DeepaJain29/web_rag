@@ -1,0 +1,42 @@
+# Environments & Credentials
+.env
+.env.*
+!.env.example
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python Cache & Compiled Files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Streamlit (Ignore secrets/cache, but keep our styling config)
+.streamlit/*
+!.streamlit/config.toml
+
+# IDEs & Editor configs
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# OS Files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Databases & Local Vector Stores
+*.db
+*.sqlite
+chroma_db/
+.chroma/
